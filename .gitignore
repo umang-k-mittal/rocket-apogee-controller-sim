@@ -1,0 +1,16 @@
+# Python cache & compiled files
+__pycache__/
+*.pyc
+*.pyo
+
+# Virtual environment
+.venv/
+
+# VS Code workspace/settings (optional, but recommended)
+.vscode/
+*.code-workspace
+
+# System-specific garbage (optional)
+.DS_Store
+
+
